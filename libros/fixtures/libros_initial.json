@@ -1,0 +1,38 @@
+[
+  {
+    "model": "libros.book",
+    "pk": 1,
+    "fields": {
+      "title": "El río",
+      "author": "Francine Rivers",
+      "year": 1992,
+      "genre": "Drama",
+      "language": "Español",
+      "sinopsis": "Historia emotiva sobre fe y relaciones."
+    }
+  },
+  {
+    "model": "libros.book",
+    "pk": 2,
+    "fields": {
+      "title": "Flujo de esperanza",
+      "author": "Francine Rivers",
+      "year": 1995,
+      "genre": "Inspiracional",
+      "language": "Español",
+      "sinopsis": "Relato inspirador."
+    }
+  },
+  {
+    "model": "libros.book",
+    "pk": 3,
+    "fields": {
+      "title": "Caminos de fe",
+      "author": "Francine Rivers",
+      "year": 2001,
+      "genre": "Romance",
+      "language": "Español",
+      "sinopsis": "Novela romántica con trasfondo espiritual."
+    }
+  }
+]

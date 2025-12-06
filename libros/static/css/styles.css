@@ -1,0 +1,7 @@
+body { background: #cd63e8; }
+h1, h3 { color: #f90085; }
+.table-hover tbody tr:hover { background-color: #f26ccc; }
+.card { box-shadow: 0 1px 3px rgba(240, 86, 222, 0.05); }
+.navbar-custom {
+    background-color: #b10aa6;  /* <-- AQUÍ CAMBIAS EL COLOR */
+}
